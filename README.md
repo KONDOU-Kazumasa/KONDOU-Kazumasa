@@ -1,16 +1,28 @@
-## Hi there 👋
+## About Me
 
-<!--
-**KONDOU-Kazumasa/KONDOU-Kazumasa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer working with C, C++, Objective-C, Python, Java, and AWS.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Details |
+| --- | --- |
+| Languages | C, C++, Objective-C, Python, Java |
+| Cloud | AWS |
+
+## Certifications
+
+### AWS
+
+- AWS Certified Solutions Architect – Associate (2026)
+- AWS Certified AI Practitioner (2026)
+- AWS Certified Cloud Practitioner (2026)
+
+### Other International Certifications
+
+- OMG Certified UML Professional (OCUP) – Fundamental
+
+### Japanese Certifications
+
+- Fundamental Information Technology Engineer Examination (FE) – national exam
+- Python 3 Certified Engineer Basic Examination
+- Generative AI Passport
